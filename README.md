@@ -1,113 +1,253 @@
-🔥 Calories Burnt Prediction using Machine Learning
-📌 Project Overview
+# 🔥 Calories Burnt Prediction using Machine Learning
 
-This project focuses on predicting the number of calories burned during physical activity using a machine learning regression model. The model is trained on user and exercise-related data such as gender, age, height, weight, duration, heart rate, and body temperature.
+## 📌 Project Overview
 
-A Random Forest Regressor is used to achieve highly accurate predictions, with excellent performance on both training and testing datasets.
+This project predicts the **number of calories burned during physical activity** using Machine Learning. It leverages user demographics and exercise-related features to estimate calorie expenditure with high accuracy.
 
-📊 Dataset Description
+A **Random Forest Regressor** is trained on structured fitness data, delivering excellent predictive performance on both training and testing datasets.
 
-Two datasets are used and merged:
+---
 
-calories1.csv → Contains Calories burned
+## 🚀 Features
 
-calories2.csv → Contains user and exercise features
+* 📊 Accurate calorie burn prediction
+* 🤖 Random Forest Regression model
+* 🧹 Data preprocessing and feature engineering
+* 📈 High model performance with excellent R² scores
+* 📉 Actual vs Predicted visualization
+* 📚 Clean and interpretable machine learning workflow
+* 🔬 Easy to extend and deploy
 
-Features Used:
+---
 
-Gender (encoded)
+## 📂 Dataset Description
 
-Age
+The project uses two datasets that are merged before training:
 
-Height
+* **`calories1.csv`** → Contains calories burned
+* **`calories2.csv`** → Contains user and exercise information
 
-Weight
+### Input Features
 
-Duration
+* Gender
+* Age
+* Height
+* Weight
+* Duration
+* Heart Rate
+* Body Temperature
 
-Heart Rate
+### 🎯 Target Variable
 
-Body Temperature
+* Calories Burned
 
-Target Variable:
+---
 
-Calories
-
-⚙️ Data Preprocessing
+## ⚙️ Data Preprocessing
 
 The following preprocessing steps are performed:
 
-Merging datasets
+* Merge multiple datasets
+* Remove unnecessary columns (`User_ID`)
+* Encode categorical variables (`Gender`)
+* Check for missing values
+* Split data into training and testing sets (80:20)
+* Prepare data for model training
 
-Dropping unnecessary column (User_ID)
+---
 
-Encoding categorical data (Gender) using Label Encoding
+## 🤖 Machine Learning Model
 
-Checking for missing values
+### Algorithm
 
-Splitting data into training (80%) and testing (20%)
+* **Random Forest Regressor**
 
-🤖 Model Used
+### Why Random Forest?
 
-Algorithm: Random Forest Regressor
+* Handles non-linear relationships effectively
+* Reduces overfitting through ensemble learning
+* Works well on structured datasets
+* Provides robust and accurate predictions
 
-Library: sklearn.ensemble
+---
 
-Why Random Forest?
+## 📊 Model Performance
 
-Handles non-linearity well
+### Training Performance
 
-Reduces overfitting
+| Metric             |    Score |
+| ------------------ | -------: |
+| R² Score           |  ~0.9946 |
+| Mean Squared Error | Very Low |
 
-High accuracy on structured data
+### Testing Performance
 
-📈 Model Evaluation
-Training Performance:
+| Metric             |    Score |
+| ------------------ | -------: |
+| R² Score           |  ~0.9992 |
+| Mean Squared Error | Very Low |
 
-R² Score: ~0.9946
+These results demonstrate excellent predictive capability and strong generalization performance.
 
-Mean Squared Error (MSE): Very low
+---
 
-Testing Performance:
+## 📈 Visualizations
 
-R² Score: ~0.9992
+The project includes visual analysis such as:
 
-Mean Squared Error (MSE): Very low
+* 📉 Actual vs Predicted Calories
+* 📊 Training Data Performance
+* 📊 Testing Data Performance
 
-➡️ These results indicate excellent generalization and no overfitting.
+The close alignment of predicted values with actual values indicates high model accuracy.
 
-📉 Visualization
+---
 
-Scatter plots are used to visualize Actual vs Predicted Calories
+## 🛠️ Technologies Used
 
-Separate visualization for Training vs Testing data
+* Python
+* NumPy
+* Pandas
+* Matplotlib
+* Scikit-learn
+* Jupyter Notebook
 
-Strong alignment along the diagonal confirms model accuracy
+---
 
-🛠️ Technologies & Libraries Used
+## 📁 Project Structure
 
-Python
+```text
+Calories_Burnt_Prediction/
+│
+├── Calories_Burnt_Prediction.ipynb
+├── calories1.csv
+├── calories2.csv
+├── Calories_Modified_Dataset/
+├── README.md
+└── requirements.txt (optional)
+```
 
-NumPy
+---
 
-Pandas
+## ▶️ Getting Started
 
-Matplotlib
+### 1. Clone the Repository
 
-Scikit-learn
+```bash
+git clone https://github.com/Hemang-K/ML_with_Calories_Burnt_Prediction.git
+cd ML_with_Calories_Burnt_Prediction
+```
 
-Jupyter Notebook
+### 2. Install Dependencies
 
-✅ Conclusion
+```bash
+pip install numpy pandas matplotlib scikit-learn jupyter
+```
 
-This project demonstrates how machine learning can be effectively used to predict calories burned with very high accuracy. The Random Forest model performs exceptionally well and is suitable for real-world fitness and health applications.
+### 3. Launch Jupyter Notebook
 
-📌 Future Improvements
+```bash
+jupyter notebook
+```
 
-Cross-validation
+Open:
 
-Feature importance analysis
+```text
+Calories_Burnt_Prediction.ipynb
+```
 
-Model deployment (Flask / Streamlit)
+and run all cells.
 
-Real-time user input interface
+---
+
+## 📋 Workflow
+
+```text
+Dataset Collection
+        │
+        ▼
+Data Preprocessing
+        │
+        ▼
+Feature Engineering
+        │
+        ▼
+Train-Test Split
+        │
+        ▼
+Random Forest Training
+        │
+        ▼
+Model Evaluation
+        │
+        ▼
+Prediction & Visualization
+```
+
+---
+
+## ✅ Conclusion
+
+This project demonstrates how Machine Learning can accurately estimate calories burned based on physiological and exercise-related features.
+
+The Random Forest Regressor achieves excellent predictive performance, making it suitable for applications in:
+
+* 🏃 Fitness Tracking
+* 💪 Health Monitoring
+* 📱 Smart Health Applications
+* 🩺 Wellness Analytics
+
+---
+
+## 🔮 Future Improvements
+
+* ✅ Cross-validation
+* 📊 Feature importance analysis
+* 🌐 Flask/Streamlit deployment
+* 📱 Real-time prediction interface
+* ☁️ Cloud deployment
+* 📈 Hyperparameter tuning
+* 🔍 Model comparison with XGBoost and LightGBM
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+2. Create a feature branch
+3. Commit your changes
+4. Push to your branch
+5. Open a Pull Request
+
+---
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 👨‍💻 Author
+
+**Hemang K**
+
+AI/ML Enthusiast • Python Developer • Machine Learning Explorer
+
+---
+
+## ⭐ Support
+
+If you found this project useful:
+
+* ⭐ Star the repository
+* 🍴 Fork the project
+* 📢 Share it with others
+* 💡 Contribute improvements
+
+---
+
+## 📌 Keywords
+
+Machine Learning • Random Forest • Calories Prediction • Regression • Scikit-learn • Python • Data Science • Health Analytics • Fitness AI • Predictive Modeling
